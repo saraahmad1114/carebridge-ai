@@ -1,0 +1,1 @@
+{"expo":{"android":{"package":"com.saraahmad.carebridge"},"ios":{"bundleIdentifier":"com.saraahmad.carebridge","supportsTablet":true},"name":"CareBridge AI","orientation":"portrait","plugins":["expo-secure-store","expo-document-picker"],"scheme":"carebridge","slug":"carebridge-ai","userInterfaceStyle":"light","version":"1.0.0"}}
